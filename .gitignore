@@ -1,0 +1,8 @@
+backups/
+logs/
+manifests/
+reports/
+restored/
+tmp/
+*.tar.gz
+*.sha256
